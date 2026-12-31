@@ -609,6 +609,7 @@
 - [Slides][Challenges in Developing Spoken Language Models](https://drive.google.com/file/d/1gPjnjGKxeCF72gisPVuQlDvogXQCtNk4/view) *slides*
 - [GitHub][speech-trident](https://github.com/ga642381/speech-trident) : Awesome speech/audio LLMs, representation learning, and codec models
 - [GitHub][Awesome-Speech-Language-Model](https://github.com/ddlBoJack/Awesome-Speech-Language-Model) : Paper, Code and Resources for Speech Language Model and End2End Speech Dialogue System
+- [Interactive Lab][Arcmira Audio Tokenization & RVQ Lab](https://arcmira.com/speech-glossary/asr/audio-tokenization-rvq) : Browser Web Audio lab auditioning EnCodec, Kyutai Mimi 12.5 Hz, and SNAC 24 kHz RVQ codebook layers
 
 
 
